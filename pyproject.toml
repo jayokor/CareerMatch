@@ -1,0 +1,28 @@
+[project]
+name = "career-match"
+version = "0.1.0"
+description = "CS 441 personalized job recommender: eligibility-aware ranking with ML baselines and semantic models"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4",
+    "joblib",
+    "lxml",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pypdf",
+    "requests",
+    "scikit-learn",
+    "sentence-transformers>=6.3.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "jupyterlab",
+    "pytest",
+]
+
+[tool.uv]
+package = false
